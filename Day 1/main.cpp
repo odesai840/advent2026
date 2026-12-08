@@ -5,7 +5,7 @@
 #include <algorithm>
 #include <iostream>
 
-int main(){
+int main () {
     /*
     // Part 1
     std::ifstream file ("input.txt");
